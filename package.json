@@ -38,5 +38,12 @@
     "vite": "8.4.4",
     "vite-plugin-web-extension": "4.5.1",
     "web-ext": "10.10.0"
+  },
+  "overrides": {
+    "web-ext-run": {
+      "fx-runner": {
+        "shell-quote": "1.12.0"
+      }
+    }
   }
 }
