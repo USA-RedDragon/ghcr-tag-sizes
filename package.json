@@ -34,8 +34,8 @@
     "jsdom": "30.1.3",
     "selenium-webdriver": "4.55.0",
     "tsx": "4.23.16",
-    "typescript": "7.0.2",
-    "vite": "8.4.4",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
     "vite-plugin-web-extension": "4.5.1",
     "web-ext": "10.10.0"
   },
